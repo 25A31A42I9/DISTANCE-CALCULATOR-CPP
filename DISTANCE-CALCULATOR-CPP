@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double speed, hours, distance;
+
+    // Get input from user
+    cout << "Enter the speed of the vehicle (in mph or km/h): ";
+    cin >> speed;
+
+    cout << "Enter the hours traveled: ";
+    cin >> hours;
+
+    // Validate inputs
+    if (speed < 0 || hours < 0) {
+        cout << "Speed and hours cannot be negative." << endl;
+    } else {
+        // Calculate distance: Distance = Speed * Time
+        distance = speed * hours;
+        cout << "Total distance traveled: " << distance << endl;
+    }
+
+    return 0;
+}
